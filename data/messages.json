@@ -136,5 +136,28 @@
       "publicKey": "{\"crv\":\"P-256\",\"ext\":true,\"key_ops\":[\"verify\"],\"kty\":\"EC\",\"x\":\"eZV4XHtguoZJZC1x4PIHLink4PUkeLfGOkBYIptuwHo\",\"y\":\"ht-0zW27r2pq0wbO_iTOMg1fK5sYCpakSEQPuE2g_KY\"}",
       "signature": "iBB/WP9dKKXsL0gaN2xfMZsaJruLgzlFBcRh2QvLEieH+iv3zicdiyxzkqWLqk7qw8jtbf2g4i4KEq0Rc8+Mvw=="
     }
+  },
+  {
+    "id": "1796671496852-833v0",
+    "createdAt": "2026-12-07T19:28:13.944Z",
+    "payload": {
+      "version": 1,
+      "roomId": "public",
+      "senderHash": "378c4326",
+      "color": "#7FFFD4",
+      "device": "desktop",
+      "avatarSeed": 0,
+      "salt": "km1uBMrAB7uZrX40coNa3A==",
+      "iv": "Z2yrXvWb36yVSkCi",
+      "ciphertext": "3Ty5hD9y/ohStPql47WWZaRZUk7ySmWrskOvEdbPO/bxBPqLPNuP0XeJrFshSRVaXIAUQr1q8U4LMkSpkq1mUzjVIQj0TiBKcI2fdN1z/gT/rguqZbG94Q07RS2eSknjZ8K8GpRcGK5h2v1DtH9hzRs4KZKOBKAN9Wk=",
+      "timestamp": 1796671496852,
+      "pow": {
+        "nonce": "1782",
+        "difficulty": 12,
+        "challenge": "public:378c4326:1796671496852"
+      },
+      "publicKey": "{\"crv\":\"P-256\",\"ext\":true,\"key_ops\":[\"verify\"],\"kty\":\"EC\",\"x\":\"ZmwI6Kj52m3FrGf9rPda5vLCvSMuKHaq-C7QdSpYTa8\",\"y\":\"1xiuoTerJms0a_2I0Ca8ZEKxNbGiPQNvYT002kDjEPE\"}",
+      "signature": "OYPwZ4Kz6CXPPn7ZHb9ATNqt6PQU7r1px73efyt25RWXjTDEBo4Upp/lqL3iMibp48yLe4uFl5diegx1+q+gGg=="
+    }
   }
 ]
